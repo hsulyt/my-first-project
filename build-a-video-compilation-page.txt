@@ -1,0 +1,48 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+<main>
+    <h1>Food Around In Myanmar</h1>
+    <p>The culinary traditions of Myanmar represent a harmonious blend of flavors, spices, and time-honored practices. Across the country, regional specialties highlight the influence of geography, culture, and locally sourced ingredients.</p>
+
+     <section>
+         <h2>Mohinga (မုန့်ဟင်းခါး)</h2>
+     <p>Mohinga is Myanmar’s most popular traditional dish and is often eaten for breakfast. It is a warm rice noodle soup made with fish broth and flavored with herbs and spices. It is usually served with crispy toppings for extra texture.</p>
+
+     <iframe width="400" height="400"
+        src="https://www.youtube.com/embed/6Qx3p3ZpK0E"
+        title="Mohinga Video" allowfullscreen>
+    </iframe>
+    </section>
+    <section>
+        <h2>Shan Noodles (ရှမ်းခေါက်ဆွဲ)</h2>
+    <p>Shan noodles come from Shan State. They are usually served with chicken or pork, tomato sauce, and pickled vegetables.</p>
+    <iframe width="400" height="400"
+        src="https://www.youtube.com/embed/8kZyFZp8rXc"
+        title="Shan Noodles Video"
+        allowfullscreen>
+    </iframe>
+    </section>
+    <section>
+    <h2>Tea Leaf Salad (လက်ဖက်သုပ်)</h2>
+    <p>Tea leaf salad is a unique Myanmar dish made from fermented tea leaves,
+        nuts, beans, garlic, and lime. It has a mix of crunchy and sour flavors.
+    </p> 
+    <iframe width="400" height="225"
+        src="https://www.youtube.com/embed/Yz0lGk6x9Qk"
+        title="Tea Leaf Salad Video"
+        allowfullscreen>
+    </iframe>
+     </section>
+</body>
+
+</html>
+
+** end of index.html **
+
